@@ -1,0 +1,25 @@
+{
+  "rows": 19675,
+  "test_rows": 3935,
+  "best_model": "Random Forest",
+  "results": {
+    "Linear Regression": {
+      "cv_r2": 0.6195,
+      "r2": 0.6162,
+      "mae": 45199,
+      "rmse": 61864
+    },
+    "Decision Tree": {
+      "cv_r2": 0.6898,
+      "r2": 0.7006,
+      "mae": 37130,
+      "rmse": 54635
+    },
+    "Random Forest": {
+      "cv_r2": 0.79,
+      "r2": 0.7917,
+      "mae": 30476,
+      "rmse": 45579
+    }
+  }
+}
